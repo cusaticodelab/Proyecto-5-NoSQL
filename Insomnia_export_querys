@@ -1,0 +1,154 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: moviesdb
+meta:
+  id: wrk_0eeb3bd6fd434df495705e2a81e174a5
+  created: 1786617176081
+  modified: 1786617176081
+  description: ""
+collection:
+  - url: http://localhost:4080/movies
+    name: Get All Movies
+    meta:
+      id: req_2505054623364f318e38253bc879b836
+      created: 1786617193104
+      modified: 1786618183407
+      isPrivate: false
+      description: ""
+      sortKey: -1786617193104
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:4080/shows
+    name: Route Not Found
+    meta:
+      id: req_5edc332eda44473db188291c171a5fa2
+      created: 1786618241294
+      modified: 1786618954601
+      isPrivate: false
+      description: ""
+      sortKey: -1786618241294
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:4080/movies
+    name: Create Movie
+    meta:
+      id: req_86226138a7b3420b8144cf403303afbc
+      created: 1786618985551
+      modified: 1786619378287
+      isPrivate: false
+      description: ""
+      sortKey: -1786618985551
+    method: POST
+    body:
+      mimeType: application/json
+      text: |2-
+          {
+            "title": "Inception",
+            "genre": "Science Fiction",
+            "director": "Christopher Nolan",
+            "year": 2010,
+            "rating": 8.8,
+            "watched": false
+          }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:4080/movies/6a7dade12489a690e44e355a
+    name: Get Movie By ID
+    meta:
+      id: req_d2e477d93f3f4a5ca85a99d8846e6a03
+      created: 1786619440511
+      modified: 1786621727513
+      isPrivate: false
+      description: ""
+      sortKey: -1786619440511
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:4080/movies/6a7dade12489a690e44e3550
+    name: Delete Movie
+    meta:
+      id: req_3a004b041787410cb8fef0525237c3f7
+      created: 1786623374507
+      modified: 1786623500248
+      isPrivate: false
+      description: ""
+      sortKey: -1786623374507
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:4080/movies/6a7dade12489a690e44e355b
+    name: Update Movie
+    meta:
+      id: req_4fadfbde33a241cdb49ba4158604be3d
+      created: 1786623555954
+      modified: 1786623768632
+      isPrivate: false
+      description: ""
+      sortKey: -1786623555954
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"rating": 8.2,
+        	"watched": false
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_9dbb6a9e72517514028df3fa386c7887f4ea0409
+    created: 1786617176084
+    modified: 1786617176084
+environments:
+  name: Base Environment
+  meta:
+    id: env_9dbb6a9e72517514028df3fa386c7887f4ea0409
+    created: 1786617176083
+    modified: 1786617176083
+    isPrivate: false
